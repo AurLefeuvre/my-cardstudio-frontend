@@ -1,0 +1,75 @@
+steps:
+  # Install dependencies (shared via /workspace with the steps below)
+  - name: "node:20-alpine"
+    id: "install"
+    entrypoint: "npm"
+    args: ["ci"]
+    waitFor: ["-"]
+
+  # ESLint
+  - name: "node:20-alpine"
+    id: "lint"
+    entrypoint: "npm"
+    args: ["run", "lint"]
+    waitFor: ["install"]
+
+  # Prettier format check
+  - name: "node:20-alpine"
+    id: "format-check"
+    entrypoint: "npm"
+    args: ["run", "format:check"]
+    waitFor: ["install"]
+
+  # Vitest unit tests
+  - name: "node:20-alpine"
+    id: "test"
+    entrypoint: "npm"
+    args: ["run", "test:run"]
+    waitFor: ["install"]
+
+  # Build Docker image
+  - name: "gcr.io/cloud-builders/docker"
+    id: "build-image"
+    args:
+      - "build"
+      - "-t"
+      - "eu.gcr.io/$PROJECT_ID/my-card-studio:$SHORT_SHA"
+      - "-t"
+      - "eu.gcr.io/$PROJECT_ID/my-card-studio:latest"
+      - "."
+    waitFor: ["lint", "format-check", "test"]
+
+  # Push to Container Registry
+  - name: "gcr.io/cloud-builders/docker"
+    id: "push-image"
+    args:
+      - "push"
+      - "--all-tags"
+      - "eu.gcr.io/$PROJECT_ID/my-card-studio"
+    waitFor: ["build-image"]
+
+  # Deploy to Cloud Run
+  - name: "gcr.io/google.com/cloudsdktool/cloud-sdk"
+    id: "deploy-cloudrun"
+    entrypoint: gcloud
+    args:
+      - "run"
+      - "deploy"
+      - "my-card-studio"
+      - "--image=eu.gcr.io/$PROJECT_ID/my-card-studio:$SHORT_SHA"
+      - "--region=europe-west4"
+      - "--service-account=my-card-studio@$PROJECT_ID.iam.gserviceaccount.com"
+      - "--memory=4Gi"
+      - "--timeout=300"
+      - "--port=3000"
+      - "--min-instances=0"
+      - "--max-instances=3"
+      - "--allow-unauthenticated"
+    waitFor: ["push-image"]
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+
+images:
+  - "eu.gcr.io/$PROJECT_ID/my-card-studio:$SHORT_SHA"
+  - "eu.gcr.io/$PROJECT_ID/my-card-studio:latest"

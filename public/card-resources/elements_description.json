@@ -1,0 +1,576 @@
+[
+  {
+    "src": "/card-resources/elements/Objects/bow_1.png",
+    "category": "Objects",
+    "image_name": "bow_1",
+    "style": "Cartoon",
+    "description": "A basic ranged attack. Deal damage to a single target. Can be upgraded for increased range or damage."
+  },
+  {
+    "src": "/card-resources/elements/Objects/bow_2.png",
+    "category": "Objects",
+    "image_name": "bow_2",
+    "style": "Fantasy",
+    "description": "A basic bow. Equip to a hero to grant ranged attacks."
+  },
+  {
+    "src": "/card-resources/elements/Objects/donjon_1.png",
+    "category": "Objects",
+    "image_name": "donjon_1",
+    "style": "Fantasy",
+    "description": "A defensive structure. Can be used to protect other cards or deal damage to enemy cards."
+  },
+  {
+    "src": "/card-resources/elements/Objects/gun_1.png",
+    "category": "Objects",
+    "image_name": "gun_1",
+    "style": "Sci-fi",
+    "description": "A basic weapon card. Low damage, but high accuracy. Can be upgraded with attachments."
+  },
+  {
+    "src": "/card-resources/elements/Objects/helmet_1.png",
+    "category": "Objects",
+    "image_name": "helmet_1",
+    "style": "Medieval",
+    "description": "A knight's helmet. Could be used for a defense card or a knight character card."
+  },
+  {
+    "src": "/card-resources/elements/Objects/pickaxe_1.png",
+    "category": "Objects",
+    "image_name": "pickaxe_1",
+    "style": "Cartoon",
+    "description": "A tool card. Can be used to gather resources or destroy enemy structures."
+  },
+  {
+    "src": "/card-resources/elements/Objects/rocket_1.png",
+    "category": "Objects",
+    "image_name": "rocket_1",
+    "style": "Sci-fi",
+    "description": "A fast vehicle card. Can be used to quickly move units across the board or to attack enemy bases."
+  },
+  {
+    "src": "/card-resources/elements/Objects/shovel_1.png",
+    "category": "Objects",
+    "image_name": "shovel_1",
+    "style": "Cartoon",
+    "description": "Dig for resources. Can be used to find treasures or to bury something."
+  },
+  {
+    "src": "/card-resources/elements/Objects/spear_1.png",
+    "category": "Objects",
+    "image_name": "spear_1",
+    "style": "Cartoon",
+    "description": "A basic weapon card. Can be used to attack an enemy."
+  },
+  {
+    "src": "/card-resources/elements/Objects/sword_1.png",
+    "category": "Objects",
+    "image_name": "sword_1",
+    "style": "Cartoon",
+    "description": "A basic sword for a warrior character. Could be used as an attack card or an equipment card."
+  },
+  {
+    "src": "/card-resources/elements/Objects/sword_2.png",
+    "category": "Objects",
+    "image_name": "sword_2",
+    "style": "Fantasy",
+    "description": "A powerful sword with runes. Can be used as an equipment card to boost attack."
+  },
+  {
+    "src": "/card-resources/elements/Objects/sword_3.png",
+    "category": "Objects",
+    "image_name": "sword_3",
+    "style": "Sci-fi",
+    "description": "A powerful weapon that deals extra damage to robotic enemies."
+  },
+  {
+    "src": "/card-resources/elements/Objects/target_1.png",
+    "category": "Objects",
+    "image_name": "target_1",
+    "style": "Abstract",
+    "description": "Target an enemy. Deal damage equal to your attack."
+  },
+  {
+    "src": "/card-resources/elements/Objects/war_1.png",
+    "category": "Objects",
+    "image_name": "war_1",
+    "style": "Abstract",
+    "description": "Could represent an attack action, a warrior class, or a combat-related resource."
+  },
+  {
+    "src": "/card-resources/elements/Resources/argile_1.png",
+    "category": "Resources",
+    "image_name": "argile_1",
+    "style": "Cartoon",
+    "description": "Resource card: Bricks. Used for building structures or fortifications."
+  },
+  {
+    "src": "/card-resources/elements/Resources/beer_1.png",
+    "category": "Resources",
+    "image_name": "beer_1",
+    "style": "Cartoon",
+    "description": "A card that provides resources or storage. Could also be used for a gambling mechanic."
+  },
+  {
+    "src": "/card-resources/elements/Resources/bubble_1.png",
+    "category": "Resources",
+    "image_name": "bubble_1",
+    "style": "Cartoon",
+    "description": "A magical orb that grants the player extra mana or energy."
+  },
+  {
+    "src": "/card-resources/elements/Resources/diamond_1.png",
+    "category": "Resources",
+    "image_name": "diamond_1",
+    "style": "Cartoon",
+    "description": "A resource card. Can be used to buy other cards or activate abilities."
+  },
+  {
+    "src": "/card-resources/elements/Resources/factory_1.png",
+    "category": "Resources",
+    "image_name": "factory_1",
+    "style": "Sci-fi",
+    "description": "A factory that produces resources, but also pollution. Could be used to generate energy or materials, but at a cost."
+  },
+  {
+    "src": "/card-resources/elements/Resources/factory_2.png",
+    "category": "Resources",
+    "image_name": "factory_2",
+    "style": "Fantasy",
+    "description": "A building that produces resources. It could be used to generate mana, gold, or other resources."
+  },
+  {
+    "src": "/card-resources/elements/Resources/factory_3.png",
+    "category": "Resources",
+    "image_name": "factory_3",
+    "style": "Cartoon",
+    "description": "A factory card that produces resources or pollutes the environment."
+  },
+  {
+    "src": "/card-resources/elements/Resources/flame_1.png",
+    "category": "Resources",
+    "image_name": "flame_1",
+    "style": "Abstract",
+    "description": "Represents fire damage, a fire elemental, or a fire-based ability."
+  },
+  {
+    "src": "/card-resources/elements/Resources/flame_2.png",
+    "category": "Resources",
+    "image_name": "flame_2",
+    "style": "Abstract",
+    "description": "Could represent a mana symbol, an elemental power, or a status effect like 'burning'."
+  },
+  {
+    "src": "/card-resources/elements/Resources/flash_1.png",
+    "category": "Resources",
+    "image_name": "flash_1",
+    "style": "Abstract",
+    "description": "Lightning Bolt: Deal 3 damage to target creature or player."
+  },
+  {
+    "src": "/card-resources/elements/Resources/gold_1.png",
+    "category": "Resources",
+    "image_name": "gold_1",
+    "style": "Cartoon fantasy",
+    "description": "A pile of gold. Could be used as a resource card, or a treasure card."
+  },
+  {
+    "src": "/card-resources/elements/Resources/heart_1.png",
+    "category": "Resources",
+    "image_name": "heart_1",
+    "style": "Abstract",
+    "description": "A simple heart icon. Could represent health, love, or a healing effect."
+  },
+  {
+    "src": "/card-resources/elements/Resources/leaf_1.png",
+    "category": "Resources",
+    "image_name": "leaf_1",
+    "style": "Cartoon",
+    "description": "A leaf symbol for a card game. Could represent nature, healing, or poison."
+  },
+  {
+    "src": "/card-resources/elements/Resources/metal_1.png",
+    "category": "Resources",
+    "image_name": "metal_1",
+    "style": "Cartoon",
+    "description": "A resource card. Can be used to buy other cards or abilities."
+  },
+  {
+    "src": "/card-resources/elements/Resources/planet_1.png",
+    "category": "Resources",
+    "image_name": "planet_1",
+    "style": "Cartoon",
+    "description": "A card representing the Earth. Could be used for resource generation or global effects."
+  },
+  {
+    "src": "/card-resources/elements/Resources/planet_2.png",
+    "category": "Resources",
+    "image_name": "planet_2",
+    "style": "Cartoon",
+    "description": "A lush, green planet. Could be a resource card, or a location to explore."
+  },
+  {
+    "src": "/card-resources/elements/Resources/planet_3.png",
+    "category": "Resources",
+    "image_name": "planet_3",
+    "style": "Cartoon",
+    "description": "A planet card. Could be used for resource generation or as a location card."
+  },
+  {
+    "src": "/card-resources/elements/Resources/potion_1.png",
+    "category": "Resources",
+    "image_name": "potion_1",
+    "style": "Cartoon fantasy",
+    "description": "Potion card. Can be used to restore health or mana. Can also be used as a poison."
+  },
+  {
+    "src": "/card-resources/elements/Resources/potion_2.png",
+    "category": "Resources",
+    "image_name": "potion_2",
+    "style": "Cartoon fantasy",
+    "description": "Potion: Restore 5 health points. Can be used once per turn."
+  },
+  {
+    "src": "/card-resources/elements/Resources/potion_3.png",
+    "category": "Resources",
+    "image_name": "potion_3",
+    "style": "Cartoon",
+    "description": "A potion or flask. Could be used to restore health or mana."
+  },
+  {
+    "src": "/card-resources/elements/Resources/potion_4.png",
+    "category": "Resources",
+    "image_name": "potion_4",
+    "style": "Fantasy",
+    "description": "Potion of Greater Healing: Restore 10 health to your hero. Discard after use."
+  },
+  {
+    "src": "/card-resources/elements/Resources/stone_1.png",
+    "category": "Resources",
+    "image_name": "stone_1",
+    "style": "Cartoon",
+    "description": "Resource card. Can be used to build structures or craft items."
+  },
+  {
+    "src": "/card-resources/elements/Resources/time_1.png",
+    "category": "Resources",
+    "image_name": "time_1",
+    "style": "Cartoon",
+    "description": "A card that manipulates time. It could speed up or slow down the game."
+  },
+  {
+    "src": "/card-resources/elements/Resources/water_1.png",
+    "category": "Resources",
+    "image_name": "water_1",
+    "style": "Cartoon",
+    "description": "Water symbol. Could be used as a mana symbol, or to represent water-based attacks or defenses."
+  },
+  {
+    "src": "/card-resources/elements/Resources/weather_1.png",
+    "category": "Resources",
+    "image_name": "weather_1",
+    "style": "Cartoon",
+    "description": "A dark cloud that can be used as a weather effect or a symbol of bad luck."
+  },
+  {
+    "src": "/card-resources/elements/Resources/weather_2.png",
+    "category": "Resources",
+    "image_name": "weather_2",
+    "style": "Cartoon",
+    "description": "Weather condition. Could be used to affect gameplay, like reducing attack power or movement."
+  },
+  {
+    "src": "/card-resources/elements/Resources/weather_3.png",
+    "category": "Resources",
+    "image_name": "weather_3",
+    "style": "Cartoon fantasy",
+    "description": "Deals damage to all enemy creatures. May cause stun."
+  },
+  {
+    "src": "/card-resources/elements/Resources/weather_4.png",
+    "category": "Resources",
+    "image_name": "weather_4",
+    "style": "Cartoon",
+    "description": "Could be used as a sun symbol for a card that provides light or fire damage."
+  },
+  {
+    "src": "/card-resources/elements/Resources/wine_1.png",
+    "category": "Resources",
+    "image_name": "wine_1",
+    "style": "Cartoon fantasy",
+    "description": "A stack of barrels. Could be used as a resource card, or a card that provides a bonus to units in a tavern."
+  },
+  {
+    "src": "/card-resources/elements/Resources/wood_1.png",
+    "category": "Resources",
+    "image_name": "wood_1",
+    "style": "Cartoon",
+    "description": "Resource card. Add wood to your inventory. Can be used to build structures or fuel fires."
+  },
+  {
+    "src": "/card-resources/elements/Resources/wood_2.png",
+    "category": "Resources",
+    "image_name": "wood_2",
+    "style": "Cartoon",
+    "description": "A log. Could be used as a resource, an obstacle, or a crafting component."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/add_1_1.png",
+    "category": "Tokens",
+    "image_name": "add_1_1",
+    "style": "Cartoon",
+    "description": "A simple buff card. Could be used to increase attack or defense by 1. overlayText already set to +1"
+  },
+  {
+    "src": "/card-resources/elements/Tokens/add_2_1.png",
+    "category": "Tokens",
+    "image_name": "add_2_1",
+    "style": "Cartoon",
+    "description": "A card that adds +2 to a player's score or attack. overlayText already set to +2"
+  },
+  {
+    "src": "/card-resources/elements/Tokens/add_3_1.png",
+    "category": "Tokens",
+    "image_name": "add_3_1",
+    "style": "Cartoon",
+    "description": "Draw 3 cards. Can be used as a bonus card or a reward. overlayText already set to 3"
+  },
+  {
+    "src": "/card-resources/elements/Tokens/add_4_1.png",
+    "category": "Tokens",
+    "image_name": "add_4_1",
+    "style": "Cartoon",
+    "description": "A card that adds +4 to a player's score or resource. Could be a bonus card. overlayText already set to +4"
+  },
+  {
+    "src": "/card-resources/elements/Tokens/add_5_1.png",
+    "category": "Tokens",
+    "image_name": "add_5_1",
+    "style": "Cartoon",
+    "description": "A card that adds +5 to a player's score or attack power. overlayText already set to +5"
+  },
+  {
+    "src": "/card-resources/elements/Tokens/broke_1.png",
+    "category": "Tokens",
+    "image_name": "broke_1",
+    "style": "Fantasy",
+    "description": "A magical artifact. Can be used as a resource card or a powerful item."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/bronze_coin_1.png",
+    "category": "Tokens",
+    "image_name": "bronze_coin_1",
+    "style": "Generic",
+    "description": "A basic resource card. Can be used as a token to represent money, points, or other resources."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/bronze_coin_2.png",
+    "category": "Tokens",
+    "image_name": "bronze_coin_2",
+    "style": "Fantasy",
+    "description": "A wooden token. Could be used as a resource, a counter, or a status marker."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/color_coin_1.png",
+    "category": "Tokens",
+    "image_name": "color_coin_1",
+    "style": "Cartoon",
+    "description": "A purple token. Could be used as a resource, currency, or victory point."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/disco_ball_1.png",
+    "category": "Tokens",
+    "image_name": "disco_ball_1",
+    "style": "Abstract",
+    "description": "A disco ball. Could be used as a card back, or as a symbol for a card effect related to luck or chance."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/disco_ball_color_1.png",
+    "category": "Tokens",
+    "image_name": "disco_ball_color_1",
+    "style": "Abstract",
+    "description": "A magical barrier or shield. Could represent defense or protection."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/gold_coin_1.png",
+    "category": "Tokens",
+    "image_name": "gold_coin_1",
+    "style": "Cartoon",
+    "description": "A gold coin. Could be used as currency or a resource."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/gold_coin_2.png",
+    "category": "Tokens",
+    "image_name": "gold_coin_2",
+    "style": "Fantasy",
+    "description": "A golden token. Could be used as a resource, currency, or victory point."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/gold_coin_3.png",
+    "category": "Tokens",
+    "image_name": "gold_coin_3",
+    "style": "Sci-fi",
+    "description": "A golden token. Could be used as currency, victory points, or a resource in a sci-fi themed card game."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/gold_coin_4.png",
+    "category": "Tokens",
+    "image_name": "gold_coin_4",
+    "style": "Sci-fi",
+    "description": "Could be used as a token for resources, currency, or victory points in a sci-fi themed card game."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/gold_coin_5.png",
+    "category": "Tokens",
+    "image_name": "gold_coin_5",
+    "style": "Sci-fi",
+    "description": "A golden artifact. Could be used as a resource, a key, or a powerful item."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/replay_1.png",
+    "category": "Tokens",
+    "image_name": "replay_1",
+    "style": "Sci-fi",
+    "description": "A card that allows a player to recycle a card from their discard pile back into their hand or deck."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/replay_2.png",
+    "category": "Tokens",
+    "image_name": "replay_2",
+    "style": "Fantasy",
+    "description": "A card that allows you to recycle a card from your discard pile back into your hand or deck."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/shield_1.png",
+    "category": "Tokens",
+    "image_name": "shield_1",
+    "style": "Generic",
+    "description": "A basic shield card. Could be used to block damage or increase defense."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/shield_2.png",
+    "category": "Tokens",
+    "image_name": "shield_2",
+    "style": "Fantasy",
+    "description": "A shield card that provides defense or protection against attacks."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/shield_3.png",
+    "category": "Tokens",
+    "image_name": "shield_3",
+    "style": "Fantasy",
+    "description": "A shield card that can be used to defend against attacks. It could represent a defensive spell or ability."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/shield_4.png",
+    "category": "Tokens",
+    "image_name": "shield_4",
+    "style": "Fantasy",
+    "description": "A magical shield that grants protection against attacks. Can be used as a defense card."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/silver_coin_1.png",
+    "category": "Tokens",
+    "image_name": "silver_coin_1",
+    "style": "Sci-fi",
+    "description": "A dial that can be used to control the power of a card or ability."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/silver_coin_2.png",
+    "category": "Tokens",
+    "image_name": "silver_coin_2",
+    "style": "Sci-fi",
+    "description": "A futuristic shield or energy source. Could be used as a defense card or a resource generator."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/silver_coin_3.png",
+    "category": "Tokens",
+    "image_name": "silver_coin_3",
+    "style": "Fantasy",
+    "description": "A coin token for a fantasy card game. Could represent gold, victory points, or other resources."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/skip_1.png",
+    "category": "Tokens",
+    "image_name": "skip_1",
+    "style": "Abstract",
+    "description": "A 'no' symbol. Could be used for a 'counter' card, or a card that negates another card's effect."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/skip_2.png",
+    "category": "Tokens",
+    "image_name": "skip_2",
+    "style": "Cartoon fantasy",
+    "description": "A 'ban' or 'cancel' card. Could negate an action or ability."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/spaceship_1.png",
+    "category": "Tokens",
+    "image_name": "spaceship_1",
+    "style": "Sci-fi",
+    "description": "A spaceship icon. Could represent a fast unit, a space-faring faction, or a technology upgrade."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/space_coin_1.png",
+    "category": "Tokens",
+    "image_name": "space_coin_1",
+    "style": "Sci-fi",
+    "description": "A futuristic shield that grants protection against energy attacks."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/space_coin_2.png",
+    "category": "Tokens",
+    "image_name": "space_coin_2",
+    "style": "Sci-fi",
+    "description": "Could be used as a card frame for a futuristic card game, or as a symbol for a powerful ability."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/space_coin_3.png",
+    "category": "Tokens",
+    "image_name": "space_coin_3",
+    "style": "Sci-fi",
+    "description": "A futuristic symbol that could represent a technology, faction, or resource in a card game."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/space_coin_4.png",
+    "category": "Tokens",
+    "image_name": "space_coin_4",
+    "style": "Sci-fi",
+    "description": "A futuristic shield or energy source. Could be used as a defense card or a resource generator."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/space_token_1.png",
+    "category": "Tokens",
+    "image_name": "space_token_1",
+    "style": "Fantasy",
+    "description": "A card frame for a powerful cosmic entity or a card that manipulates celestial energies."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/stone_1.png",
+    "category": "Tokens",
+    "image_name": "stone_1",
+    "style": "Fantasy",
+    "description": "A magical stone that can be used to cast spells or summon creatures."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/sword_1.png",
+    "category": "Tokens",
+    "image_name": "sword_1",
+    "style": "Fantasy",
+    "description": "A golden sword icon. Could represent an attack bonus, a powerful weapon, or a warrior class."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/sword_2.png",
+    "category": "Tokens",
+    "image_name": "sword_2",
+    "style": "Fantasy",
+    "description": "A magical sword that increases attack power. Can be used as an equipment card."
+  },
+  {
+    "src": "/card-resources/elements/Tokens/wax_seal_1.png",
+    "category": "Tokens",
+    "image_name": "wax_seal_1",
+    "style": "Cartoon",
+    "description": "Seal of approval. This card is protected from any negative effects."
+  }
+]

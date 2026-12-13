@@ -1,0 +1,3020 @@
+{
+  "Abysses": {
+    "name": "Abysses",
+    "path": "/card-resources/templates/Abysses.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 750,
+        "width": 1024,
+        "height": 776,
+        "image_generation_x": 1024,
+        "image_generation_y": 776
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 210,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1170,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1625,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#1B3F4F",
+      "secondaryTextColor": "#1B3F4F",
+      "textColor": "#DCDCDC"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Book 1": {
+    "name": "Book 1",
+    "path": "/card-resources/templates/Book 1.png",
+    "dimensions": {
+      "width": 1024,
+      "height": 1536
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 900,
+        "height": 768,
+        "image_generation_x": 1024,
+        "image_generation_y": 768
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 195,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1170,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1600,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#3B2415",
+      "secondaryTextColor": "#3B2415",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Book 2": {
+    "name": "Book 2",
+    "path": "/card-resources/templates/Book 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 776,
+        "image_generation_x": 1024,
+        "image_generation_y": 776
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 155,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1175,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#3A2B12",
+      "secondaryTextColor": "#3A2B12",
+      "textColor": "#3A2B12"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right"]
+  },
+  "Book 3": {
+    "name": "Book 3",
+    "path": "/card-resources/templates/Book 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 740,
+        "width": 1024,
+        "height": 760,
+        "image_generation_x": 1024,
+        "image_generation_y": 760
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 210,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1600,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#3B2415",
+      "secondaryTextColor": "#3B2415",
+      "textColor": "#3B2415"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Book 4": {
+    "name": "Book 4",
+    "path": "/card-resources/templates/Book 4.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 750,
+        "width": 1024,
+        "height": 760,
+        "image_generation_x": 1024,
+        "image_generation_y": 760
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 210,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1190,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1665,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#3B2415",
+      "secondaryTextColor": "#3B2415",
+      "textColor": "#3B2415"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Book 5": {
+    "name": "Book 5",
+    "path": "/card-resources/templates/Book 5.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 745,
+        "width": 1024,
+        "height": 800,
+        "image_generation_x": 1024,
+        "image_generation_y": 800
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 160,
+        "offsetX": 0,
+        "offsetY": 0,
+
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1165,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1610,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#333333",
+      "secondaryTextColor": "#4A3F34",
+      "textColor": "#4A3F34"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Candy 1": {
+    "name": "Candy 1",
+    "path": "/card-resources/templates/Candy 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 750,
+        "width": 1024,
+        "height": 800,
+        "image_generation_x": 1024,
+        "image_generation_y": 800
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 185,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1230,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1665,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#2C3A48",
+      "secondaryTextColor": "#3B2F44",
+      "textColor": "#3B2F44"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Candy 2": {
+    "name": "Candy 2",
+    "path": "/card-resources/templates/Candy 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 750,
+        "width": 1024,
+        "height": 760,
+        "image_generation_x": 1024,
+        "image_generation_y": 760
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 215,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1165,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1600,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#372F3E",
+      "secondaryTextColor": "#2F2F2",
+      "textColor": "#4A3C55"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Circus": {
+    "name": "Circus",
+    "path": "/card-resources/templates/Circus.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 700,
+        "width": 1024,
+        "height": 888,
+        "image_generation_x": 1024,
+        "image_generation_y": 888
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 1220,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1900,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#F7E7A6",
+      "secondaryTextColor": "#B12A1E",
+      "textColor": "#2E2E2E"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Comics 1": {
+    "name": "Comics 1",
+    "path": "/card-resources/templates/Comics 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 750,
+        "width": 1024,
+        "height": 776,
+        "image_generation_x": 1024,
+        "image_generation_y": 776
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 195,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1600,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#4A3F2A",
+      "secondaryTextColor": "#0B2F55",
+      "textColor": "#11335E"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Comics 2": {
+    "name": "Comics 2",
+    "path": "/card-resources/templates/Comics 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 820,
+        "width": 1024,
+        "height": 848,
+        "image_generation_x": 1024,
+        "image_generation_y": 848
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 220,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1305,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1725,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#4A3F2A",
+      "secondaryTextColor": "#0D3A73",
+      "textColor": "#0B2F55"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Cyberpunk 1": {
+    "name": "Cyberpunk 1",
+    "path": "/card-resources/templates/Cyberpunk 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 848,
+        "image_generation_x": 1024,
+        "image_generation_y": 848
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 150,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1230,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1670,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#35D9FF",
+      "secondaryTextColor": "#FFE14A",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Cyberpunk 2": {
+    "name": "Cyberpunk 2",
+    "path": "/card-resources/templates/Cyberpunk 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 790,
+        "width": 1024,
+        "height": 752,
+        "image_generation_x": 1024,
+        "image_generation_y": 752
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 250,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1170,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#00C8FF",
+      "secondaryTextColor": "#005A8D",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right"]
+  },
+  "Cyberpunk 3": {
+    "name": "Cyberpunk 3",
+    "path": "/card-resources/templates/Cyberpunk 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 840,
+        "image_generation_x": 1024,
+        "image_generation_y": 840
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 170,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1185,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1635,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#30E7FF",
+      "secondaryTextColor": "#E8F7FF",
+      "textColor": "#F2F2F2"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Cyberpunk 4": {
+    "name": "Cyberpunk 4",
+    "path": "/card-resources/templates/Cyberpunk 4.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 740,
+        "width": 1024,
+        "height": 760,
+        "image_generation_x": 1024,
+        "image_generation_y": 760
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1170,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1625,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#4FF3FF",
+      "secondaryTextColor": "#7CDBFF",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Disco": {
+    "name": "Disco",
+    "path": "/card-resources/templates/Disco.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 680,
+        "width": 1024,
+        "height": 704,
+        "image_generation_x": 1024,
+        "image_generation_y": 704
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 155,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1130,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1550,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#6A0F2F",
+      "secondaryTextColor": "#FFFFFF",
+      "textColor": "#6A0F2F"
+    },
+    "safeTokenZones": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right",
+      "center-description"
+    ]
+  },
+  "Dream 1": {
+    "name": "Dream 1",
+    "path": "/card-resources/templates/Dream 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 700,
+        "width": 1024,
+        "height": 800,
+        "image_generation_x": 1024,
+        "image_generation_y": 800
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 150,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#6A4FBF",
+      "secondaryTextColor": "#9C6FD8",
+      "textColor": "#3C2E4F"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Futurist 1": {
+    "name": "Futurist 21",
+    "path": "/card-resources/templates/Futurist 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 755,
+        "width": 1024,
+        "height": 872,
+        "image_generation_x": 1024,
+        "image_generation_y": 872
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 145,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1900,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#4A5AFF",
+      "secondaryTextColor": "#7E4AFF",
+      "textColor": "#2E2E2E"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Futurist 2": {
+    "name": "Futurist 2",
+    "path": "/card-resources/templates/Futurist 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 820,
+        "width": 1024,
+        "height": 976,
+        "image_generation_x": 1024,
+        "image_generation_y": 976
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 180,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1425,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1760,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#00FF00",
+      "secondaryTextColor": "#00FF00",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Futurist 3": {
+    "name": "Futurist 3",
+    "path": "/card-resources/templates/Futurist 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 800,
+        "width": 944,
+        "height": 1100,
+        "image_generation_x": 944,
+        "image_generation_y": 1024
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 60,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1485,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1800,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#6FE8FF",
+      "secondaryTextColor": "#7B3A6F",
+      "textColor": "#1B3D6D"
+    },
+    "safeTokenZones": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right",
+      "center-description"
+    ]
+  },
+  "Futurist 4": {
+    "name": "Futurist 4",
+    "path": "/card-resources/templates/Futurist 4.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 976,
+        "image_generation_x": 1024,
+        "image_generation_y": 976
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 140,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1300,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1665,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#0F4F7A",
+      "secondaryTextColor": "#5A3B8C",
+      "textColor": "#E3E6F0"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Futurist 5": {
+    "name": "Futurist 5",
+    "path": "/card-resources/templates/Futurist 5.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 856,
+        "image_generation_x": 1024,
+        "image_generation_y": 856
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 140,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1145,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#D8D8D8",
+      "secondaryTextColor": "#A7A7A7",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Futurist 6": {
+    "name": "Futurist 6",
+    "path": "/card-resources/templates/Futurist 6.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 896,
+        "image_generation_x": 1024,
+        "image_generation_y": 896
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 140,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1168,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#C71E7E",
+      "secondaryTextColor": "#8A2E68",
+      "textColor": "#2A2A2A"
+    },
+    "safeTokenZones": ["center-description", "bottom-left", "bottom-right"]
+  },
+  "Galaxy": {
+    "name": "Galaxy",
+    "path": "/card-resources/templates/Galaxy.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 750,
+        "width": 1024,
+        "height": 840,
+        "image_generation_x": 1024,
+        "image_generation_y": 840
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1235,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1700,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#184F4A",
+      "secondaryTextColor": "#266B66",
+      "textColor": "#E8FFFA"
+    },
+    "safeTokenZones": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right",
+      "center-description"
+    ]
+  },
+  "Game 1": {
+    "name": "Game 1",
+    "path": "/card-resources/templates/Game 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 680,
+        "width": 1024,
+        "height": 752,
+        "image_generation_x": 1024,
+        "image_generation_y": 752
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 160,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1130,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1560,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#2A6AD9",
+      "secondaryTextColor": "#C62828",
+      "textColor": "#2E2E2E"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Game 2": {
+    "name": "Game 2",
+    "path": "/card-resources/templates/Game 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 810,
+        "width": 1024,
+        "height": 872,
+        "image_generation_x": 1024,
+        "image_generation_y": 872
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 225,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1435,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1800,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#2A3340",
+      "secondaryTextColor": "#B88A12",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Game 3": {
+    "name": "Game 3",
+    "path": "/card-resources/templates/Game 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 975,
+        "width": 1024,
+        "height": 816,
+        "image_generation_x": 1024,
+        "image_generation_y": 816
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 300,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1490,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1700,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#0A1E3A",
+      "secondaryTextColor": "#3A7A22",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Game 4": {
+    "name": "Game 4",
+    "path": "/card-resources/templates/Game 4.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 775,
+        "width": 1024,
+        "height": 848,
+        "image_generation_x": 1024,
+        "image_generation_y": 848
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 205,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1635,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#00FFFF",
+      "secondaryTextColor": "#FF1493",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right"]
+  },
+  "Game 5": {
+    "name": "Game 5",
+    "path": "/card-resources/templates/Game 5.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 780,
+        "width": 1024,
+        "height": 848,
+        "image_generation_x": 1024,
+        "image_generation_y": 848
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 190,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1335,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1750,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#00FFFF",
+      "secondaryTextColor": "#FFFFFF",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right",
+      "center-description"
+    ]
+  },
+  "Geometric": {
+    "name": "Geometric",
+    "path": "/card-resources/templates/Geometric.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 700,
+        "width": 1024,
+        "height": 872,
+        "image_generation_x": 1024,
+        "image_generation_y": 872
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 130,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1115,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1655,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#000000",
+      "secondaryTextColor": "#D4A017",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Guinguette 1": {
+    "name": "Guinguette 1",
+    "path": "/card-resources/templates/Guinguette 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 770,
+        "width": 1024,
+        "height": 728,
+        "image_generation_x": 1024,
+        "image_generation_y": 728
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 240,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1130,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1580,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#CE9A3A",
+      "secondaryTextColor": "#A66E2A",
+      "textColor": "#3C2A1A"
+    },
+    "safeTokenZones": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right",
+      "center-description"
+    ]
+  },
+  "Guinguette 2": {
+    "name": "Guinguette 2",
+    "path": "/card-resources/templates/Guinguette 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 775,
+        "width": 1024,
+        "height": 752,
+        "image_generation_x": 1024,
+        "image_generation_y": 752
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 235,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1170,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1600,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#154724",
+      "secondaryTextColor": "#D4A017",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["top-left", "top-right", "center-description"]
+  },
+  "Guinguette 3": {
+    "name": "Guinguette 3",
+    "path": "/card-resources/templates/Guinguette 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 750,
+        "width": 1024,
+        "height": 752,
+        "image_generation_x": 1024,
+        "image_generation_y": 752
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 215,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1195,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#8A6A2F",
+      "secondaryTextColor": "#E8C875",
+      "textColor": "#F3E7C1"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Haunted 1": {
+    "name": "Haunted 1",
+    "path": "/card-resources/templates/Haunted 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 810,
+        "width": 1024,
+        "height": 808,
+        "image_generation_x": 1024,
+        "image_generation_y": 808
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 230,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1295,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1705,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#000000",
+      "secondaryTextColor": "#0A1A2A",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Haunted 2": {
+    "name": "Haunted 2",
+    "path": "/card-resources/templates/Haunted 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 825,
+        "width": 1024,
+        "height": 952,
+        "image_generation_x": 1024,
+        "image_generation_y": 952
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 220,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1420,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1750,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#0A1226",
+      "secondaryTextColor": "#162447",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right"]
+  },
+  "Haunted 3": {
+    "name": "Haunted 3",
+    "path": "/card-resources/templates/Haunted 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 740,
+        "width": 1024,
+        "height": 936,
+        "image_generation_x": 1024,
+        "image_generation_y": 936
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 155,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1875,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#0A1C3A",
+      "secondaryTextColor": "#3A1F5A",
+      "textColor": "#0F0F19"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Heros 1": {
+    "name": "Heros 1",
+    "path": "/card-resources/templates/Heros 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 840,
+        "image_generation_x": 1024,
+        "image_generation_y": 840
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 160,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1150,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1600,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#00A7D9",
+      "secondaryTextColor": "#FF1E2D",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Heros 2": {
+    "name": "Heros 2",
+    "path": "/card-resources/templates/Heros 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 790,
+        "width": 1024,
+        "height": 904,
+        "image_generation_x": 1024,
+        "image_generation_y": 904
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 175,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1875,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1600,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#003B73",
+      "secondaryTextColor": "#7A0019",
+      "textColor": "#111111"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Heros 3": {
+    "name": "Heros 3",
+    "path": "/card-resources/templates/Heros 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 770,
+        "width": 1024,
+        "height": 800,
+        "image_generation_x": 1024,
+        "image_generation_y": 800
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1225,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#F6D26A",
+      "secondaryTextColor": "#D19A32",
+      "textColor": "#2A1E15"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Heros 4": {
+    "name": "Heros 4",
+    "path": "/card-resources/templates/Heros 4.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 825,
+        "width": 1024,
+        "height": 848,
+        "image_generation_x": 1024,
+        "image_generation_y": 848
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 230,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1255,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#C22700",
+      "secondaryTextColor": "#A86A00",
+      "textColor": "#2A2A2A"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Heros 5": {
+    "name": "Heros 5",
+    "path": "/card-resources/templates/Heros 5.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 875,
+        "width": 912,
+        "height": 1104,
+        "image_generation_x": 912,
+        "image_generation_y": 1104
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 175,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1875,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1700,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#00A4C8",
+      "secondaryTextColor": "#C83232",
+      "textColor": "#1A1A1A"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Ice": {
+    "name": "Ice",
+    "path": "/card-resources/templates/Ice.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 700,
+        "width": 1024,
+        "height": 896,
+        "image_generation_x": 1024,
+        "image_generation_y": 896
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 115,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1280,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 50,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#0F3A69",
+      "secondaryTextColor": "#5E92C9",
+      "textColor": "#E8F6FF"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Love 1": {
+    "name": "Love 1",
+    "path": "/card-resources/templates/Love 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 864,
+        "image_generation_x": 1024,
+        "image_generation_y": 864
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 140,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1225,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1660,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#8B2E33",
+      "secondaryTextColor": "#7A3A52",
+      "textColor": "#2F2F2F"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Love 2": {
+    "name": "Love 2",
+    "path": "/card-resources/templates/Love 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 650,
+        "width": 1024,
+        "height": 790,
+        "image_generation_x": 1024,
+        "image_generation_y": 768
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 120,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1140,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#8B0000",
+      "secondaryTextColor": "#8B0000",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Magma": {
+    "name": "Magma",
+    "path": "/card-resources/templates/Magma.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 725,
+        "width": 1024,
+        "height": 752,
+        "image_generation_x": 1024,
+        "image_generation_y": 752
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 195,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1140,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#00B7FF",
+      "secondaryTextColor": "#D1D9FF",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Manga 1": {
+    "name": "Manga 1",
+    "path": "/card-resources/templates/Manga 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 750,
+        "width": 1024,
+        "height": 780,
+        "image_generation_x": 1024,
+        "image_generation_y": 768
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 205,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1215,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#D64500",
+      "secondaryTextColor": "#00367A",
+      "textColor": "#2A1A00"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Multicolor": {
+    "name": "Multicolor",
+    "path": "/card-resources/templates/Multicolor.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 765,
+        "width": 1024,
+        "height": 936,
+        "image_generation_x": 1024,
+        "image_generation_y": 936
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1230,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#FFD700",
+      "secondaryTextColor": "#00FFFF",
+      "textColor": "#FFFFFF"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Origami 1": {
+    "name": "Origami 1",
+    "path": "/card-resources/templates/Origami 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 780,
+        "width": 1024,
+        "height": 752,
+        "image_generation_x": 1024,
+        "image_generation_y": 752
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 240,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1150,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#4A3626",
+      "secondaryTextColor": "#3E5A6E",
+      "textColor": "#5A4636"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Origami 2": {
+    "name": "Origami 2",
+    "path": "/card-resources/templates/Origami 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 848,
+        "image_generation_x": 1024,
+        "image_generation_y": 848
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 135,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1245,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#3B2415",
+      "secondaryTextColor": "#3B2415",
+      "textColor": "#3B2415"
+    },
+    "safeTokenZones": [
+      "center-description",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  "Origami 3": {
+    "name": "Origami 3",
+    "path": "/card-resources/templates/Origami 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 752,
+        "image_generation_x": 1024,
+        "image_generation_y": 752
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 180,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1125,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#8B0000",
+      "secondaryTextColor": "#2F4F4F",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Origami 4": {
+    "name": "Origami 4",
+    "path": "/card-resources/templates/Origami 4.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 824,
+        "image_generation_x": 1024,
+        "image_generation_y": 824
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 158,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1165,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#8B0000",
+      "secondaryTextColor": "#8B0000",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Origami 5": {
+    "name": "Origami 5",
+    "path": "/card-resources/templates/Origami 5.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 745,
+        "width": 1024,
+        "height": 752,
+        "image_generation_x": 1024,
+        "image_generation_y": 752
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 215,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1140,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#8B0000",
+      "secondaryTextColor": "#8B0000",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Origami 6": {
+    "name": "Origami 6",
+    "path": "/card-resources/templates/Origami 6.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 800,
+        "width": 1024,
+        "height": 848,
+        "image_generation_x": 1024,
+        "image_generation_y": 848
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 180,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1230,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#8B0000",
+      "secondaryTextColor": "#8B0000",
+      "textColor": "#8B0000"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Simple 1": {
+    "name": "Simple 1",
+    "path": "/card-resources/templates/Simple 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 824,
+        "image_generation_x": 1024,
+        "image_generation_y": 824
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 150,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1235,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#000000",
+      "secondaryTextColor": "#000000",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "center-description"
+    ]
+  },
+  "Simple 2": {
+    "name": "Simple 2",
+    "path": "/card-resources/templates/Simple 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 690,
+        "width": 1024,
+        "height": 800,
+        "image_generation_x": 1024,
+        "image_generation_y": 800
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 155,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1165,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#000000",
+      "secondaryTextColor": "#000000",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right"]
+  },
+  "Simple 3": {
+    "name": "Simple 3",
+    "path": "/card-resources/templates/Simple 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 750,
+        "width": 1024,
+        "height": 900,
+        "image_generation_x": 1024,
+        "image_generation_y": 880
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 175,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1325,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1750,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#FFFFFF",
+      "secondaryTextColor": "#FFFFFF",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Simple 4": {
+    "name": "Simple 4",
+    "path": "/card-resources/templates/Simple 4.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 690,
+        "width": 1024,
+        "height": 824,
+        "image_generation_x": 1024,
+        "image_generation_y": 824
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 135,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1195,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#000000",
+      "secondaryTextColor": "#000000",
+      "textColor": "#000000"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right", "center-description"]
+  },
+  "Street Art 1": {
+    "name": "Street Art 1",
+    "path": "/card-resources/templates/Street Art 1.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 856,
+        "image_generation_x": 1024,
+        "image_generation_y": 856
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 170,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1245,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1675,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#B0166A",
+      "secondaryTextColor": "#C76400",
+      "textColor": "#2B1E1E"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Street Art 2": {
+    "name": "Street Art 2",
+    "path": "/card-resources/templates/Street Art 2.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 690,
+        "width": 1024,
+        "height": 824,
+        "image_generation_x": 1024,
+        "image_generation_y": 824
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 150,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1155,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1630,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#1F9CFF",
+      "secondaryTextColor": "#C92CFF",
+      "textColor": "#102040"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Street Art 3": {
+    "name": "Street Art 3",
+    "path": "/card-resources/templates/Street Art 3.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 760,
+        "width": 1024,
+        "height": 784,
+        "image_generation_x": 1024,
+        "image_generation_y": 784
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 195,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1245,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1695,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#FF432A",
+      "secondaryTextColor": "#FF6E9A",
+      "textColor": "#EAF2FF"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Time": {
+    "name": "Time",
+    "path": "/card-resources/templates/Time.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 690,
+        "width": 1024,
+        "height": 750,
+        "image_generation_x": 1024,
+        "image_generation_y": 728
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 175,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1160,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#3B2415",
+      "secondaryTextColor": "#3B2415",
+      "textColor": "#3B2415"
+    },
+    "safeTokenZones": ["top-left", "top-right", "bottom-left", "bottom-right"]
+  },
+  "Vulcain": {
+    "name": "Vulcain",
+    "path": "/card-resources/templates/Vulcain.png",
+    "dimensions": {
+      "width": 1664,
+      "height": 2496
+    },
+    "zones": {
+      "imageZone": {
+        "x": 700,
+        "y": 720,
+        "width": 1024,
+        "height": 768,
+        "image_generation_x": 1024,
+        "image_generation_y": 768
+      },
+      "titleZone": {
+        "baseX": 701,
+        "baseY": 170,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 90
+      },
+      "secondaryTextZone": {
+        "baseX": 701,
+        "baseY": 1200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 1180,
+        "height": 70
+      },
+      "descriptionZone": {
+        "baseX": 701,
+        "baseY": 1650,
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 960,
+        "height": 280
+      }
+    },
+    "defaultColors": {
+      "titleColor": "#EFC766",
+      "secondaryTextColor": "#F5A53B",
+      "textColor": "#FFE9C4"
+    },
+    "safeTokenZones": ["bottom-left", "bottom-right"]
+  }
+}
